@@ -8,7 +8,7 @@ import icon from "astro-icon";
 // https://astro.build/config
 export default defineConfig({
   site: "https://yitiane.github.io",
-  base: "/forever-begins",
+  base: "/forever-begins-suzhou",
   output: "static",
   integrations: [
     react(),
